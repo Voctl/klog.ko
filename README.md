@@ -24,6 +24,7 @@ To unload the module:
 sudo rmmod klog
 ```
 
-## `burry.sh`
+## Scripts
 
-`burry.sh` enables the module to run on system boot.
+* `burry.sh` enables the module to run on system boot.
+* `clear.sh` undos `burry.sh`
