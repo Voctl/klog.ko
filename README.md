@@ -23,3 +23,7 @@ To unload the module:
 ```
 sudo rmmod klog
 ```
+
+## `burry.sh`
+
+`burry.sh` enables the module to run on system boot.
