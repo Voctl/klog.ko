@@ -8,7 +8,7 @@ You can decide where to save the log file by editing `LOG_FILE_PATH` in `klog.c`
 make
 ```
 
-Linux kernel headers for the currenct version of the module are needed for successful build proccess.
+Linux kernel headers of the current version of the module are needed for successful build proccess.
 
 ## Inserting module
 
