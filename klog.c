@@ -57,6 +57,7 @@ static void flush_buffer(struct keyboard_logger *klogger);
 
 /*
  * US keymap
+ * I got this from: https://github.com/jarun/spy/blob/master/spy.c
  */
 static const char *us_keymap[][2] = {
 	{"\0", "\0"}, {"_ESC_", "_ESC_"}, {"1", "!"}, {"2", "@"},       // 0-3
