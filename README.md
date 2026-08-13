@@ -28,3 +28,7 @@ sudo rmmod klog
 
 * `burry.sh` enables the module to run on system boot.
 * `clear.sh` undos `burry.sh`
+
+## Reference
+
+This project originates from [emalele1688/linux-kernel-examples](https://github.com/emalele1688/linux-kernel-examples/tree/main/kernelKeyLogger)
